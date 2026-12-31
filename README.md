@@ -127,6 +127,10 @@ Eight 事業部で [Meets](https://meets.8card.net/) の開発に参加
 - Hono
 - Ruby on Rails
 
+### XR
+- Unity
+- OpenVR
+
 ### インフラ
 - PostgreSQL
 - SQLite
